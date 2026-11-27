@@ -1,0 +1,107 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#?": {
+            "dynamicWrapping": true,
+            "scaleInEditor": 1
+        },
+        "#Ground": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "#Objects": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.8216,
+            "scaleInEditor": 1
+        },
+        "Ground.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 0.62
+        },
+        "level1.tmx": {
+            "expandedObjectLayers": [
+                14,
+                6
+            ],
+            "scale": 0.7581,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 359.45125972826804,
+                "y": 271.73196148265396
+            }
+        },
+        "level1.tmx#Ground": {
+            "scaleInDock": 0.82,
+            "scaleInEditor": 1
+        },
+        "level1.tmx#Objects": {
+            "scaleInDock": 0.8463,
+            "scaleInEditor": 1
+        },
+        "level2.tmx": {
+            "expandedObjectLayers": [
+                16,
+                12
+            ],
+            "scale": 1.0841,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 360.2066230052578,
+                "y": 280.4169357070381
+            }
+        },
+        "level2.tmx#Ground": {
+            "scaleInDock": 1.142
+        },
+        "level2.tmx#Objects": {
+            "scaleInDock": 0.599
+        },
+        "level3.tmx": {
+            "expandedObjectLayers": [
+                5,
+                4
+            ],
+            "scale": 1.1439,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 383.33770434478544,
+                "y": 326.07745432293035
+            }
+        },
+        "level3.tmx#Ground": {
+            "scaleInDock": 1.4967
+        },
+        "level3.tmx#Objects": {
+            "scaleInDock": 0.8079
+        }
+    },
+    "last.imagePath": "/Users/ac/IdeaProjects/cs458/game/assets/images",
+    "map.height": 30,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 45,
+    "openFiles": [
+    ],
+    "project": "gametile.tiled-project",
+    "recentFiles": [
+        "level3.tmx",
+        "level2.tmx",
+        "level1.tmx",
+        "Ground.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
